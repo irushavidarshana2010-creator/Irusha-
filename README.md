@@ -1,2 +1,5 @@
-# Irusha-
+# elm-package generated files
+elm-stuff
+# elm-repl generated files
+repl-temp-*# Irusha-
 100
